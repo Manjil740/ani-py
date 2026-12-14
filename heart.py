@@ -1,11 +1,3 @@
-"""I LOVE YOU -> swirling glyphs -> a rotating heart and typed love notes.
-
-One clock drives everything. For beat phase p in [0, 1), the impulse
-sin(2*pi*p) * exp(-6*p) rises sharply, then settles with a tiny recoil.
-Its value is zero at both ends, so the next beat starts without a jump.
-Smoothstep eases the title reveal, morph, camera motion and phrase fades.
-The bass is simulated mathematically. No sound file or microphone is used.
-"""
 
 import math
 import os
